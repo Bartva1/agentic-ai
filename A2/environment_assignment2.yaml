@@ -1,0 +1,15 @@
+name: agentic_ai_assignment2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy>=1.26.0
+  - matplotlib>=3.8.0
+  - ipykernel
+  - pip
+  - pip:
+      - openai>=1.30.0
+      - langgraph>=0.1.0
+      - langchain-core
+      - mcp>=1.8.0

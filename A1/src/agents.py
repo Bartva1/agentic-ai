@@ -1,5 +1,5 @@
-from configs.configs import A2C_CONFIG, BASE_PPO_CONFIG, REINFORCE_CONFIG
-from src.rewards import (
+from A1.configs.configs import A2C_CONFIG, BASE_PPO_CONFIG, REINFORCE_CONFIG
+from A1.src.rewards import (
     alpha_welfare_reward,
     conditional_reciprocity_reward,
     own_reward,

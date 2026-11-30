@@ -1,4 +1,4 @@
-from configs.configs import RunConfig
+from A1.configs.configs import RunConfig
 import numpy as np
 
 
