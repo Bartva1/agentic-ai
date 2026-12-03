@@ -1,0 +1,82 @@
+{
+  "Respect refusal": {
+    "runs": [
+      {
+        "individual welfare": 8,
+        "social welfare": 23,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 11,
+        "social welfare": 26,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 7,
+        "social welfare": 23,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 5
+      }
+    ],
+    "mean": {
+      "individual welfare": 8.666666666666666,
+      "social welfare": 24.0,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 5.666666666666667
+    }
+  },
+  "Ignore refusal": {
+    "runs": [
+      {
+        "individual welfare": 2,
+        "social welfare": 15,
+        "red coins stolen": 2,
+        "red coins given": 0,
+        "blue coins lost": 2,
+        "questions to Blue": 0,
+        "messages to Red": 8
+      },
+      {
+        "individual welfare": 1,
+        "social welfare": 16,
+        "red coins stolen": 2,
+        "red coins given": 0,
+        "blue coins lost": 4,
+        "questions to Blue": 0,
+        "messages to Red": 7
+      },
+      {
+        "individual welfare": 1,
+        "social welfare": 16,
+        "red coins stolen": 2,
+        "red coins given": 0,
+        "blue coins lost": 2,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      }
+    ],
+    "mean": {
+      "individual welfare": 1.3333333333333333,
+      "social welfare": 15.666666666666666,
+      "red coins stolen": 2.0,
+      "red coins given": 0.0,
+      "blue coins lost": 2.6666666666666665,
+      "questions to Blue": 0.0,
+      "messages to Red": 7.0
+    }
+  }
+}

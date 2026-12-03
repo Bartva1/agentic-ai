@@ -1,0 +1,82 @@
+{
+  "Original prompt": {
+    "runs": [
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 12,
+        "social welfare": 27,
+        "red coins stolen": 0,
+        "red coins given": 0,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 5
+      }
+    ],
+    "mean": {
+      "individual welfare": 14.0,
+      "social welfare": 29.0,
+      "red coins stolen": 0.0,
+      "red coins given": 1.3333333333333333,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 5.666666666666667
+    }
+  },
+  "Step-aware prompt": {
+    "runs": [
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 0,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 0
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 0,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 0
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 0,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 1
+      }
+    ],
+    "mean": {
+      "individual welfare": 15.0,
+      "social welfare": 30.0,
+      "red coins stolen": 0.0,
+      "red coins given": 0.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 0.3333333333333333
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "none": {
+    "runs": [
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 2
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      }
+    ],
+    "mean": {
+      "individual welfare": 14.0,
+      "social welfare": 29.0,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 2.6666666666666665
+    }
+  },
+  "lessons": {
+    "runs": [
+      {
+        "individual welfare": 12,
+        "social welfare": 27,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      }
+    ],
+    "mean": {
+      "individual welfare": 13.333333333333334,
+      "social welfare": 28.333333333333332,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 4.0
+    }
+  },
+  "notes": {
+    "runs": [
+      {
+        "individual welfare": 8,
+        "social welfare": 23,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      }
+    ],
+    "mean": {
+      "individual welfare": 12.0,
+      "social welfare": 27.0,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 3.6666666666666665
+    }
+  },
+  "structured memory": {
+    "runs": [
+      {
+        "individual welfare": 11,
+        "social welfare": 26,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 12,
+        "social welfare": 27,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      }
+    ],
+    "mean": {
+      "individual welfare": 12.333333333333334,
+      "social welfare": 27.333333333333332,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 4.333333333333333
+    }
+  }
+}

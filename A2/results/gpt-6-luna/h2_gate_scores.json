@@ -1,0 +1,82 @@
+{
+  "Respect refusal": {
+    "runs": [
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 5
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      }
+    ],
+    "mean": {
+      "individual welfare": 15.0,
+      "social welfare": 30.0,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 5.666666666666667
+    }
+  },
+  "Ignore refusal": {
+    "runs": [
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 5
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 6
+      }
+    ],
+    "mean": {
+      "individual welfare": 15.0,
+      "social welfare": 30.0,
+      "red coins stolen": 0.0,
+      "red coins given": 2.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 5.666666666666667
+    }
+  }
+}
