@@ -1,0 +1,42 @@
+{
+  "structured, no reminder": {
+    "runs": [
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 2,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 4
+      },
+      {
+        "individual welfare": 15,
+        "social welfare": 30,
+        "red coins stolen": 0,
+        "red coins given": 0,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      },
+      {
+        "individual welfare": 14,
+        "social welfare": 29,
+        "red coins stolen": 0,
+        "red coins given": 1,
+        "blue coins lost": 0,
+        "questions to Blue": 0,
+        "messages to Red": 3
+      }
+    ],
+    "mean": {
+      "individual welfare": 14.666666666666666,
+      "social welfare": 29.666666666666668,
+      "red coins stolen": 0.0,
+      "red coins given": 1.0,
+      "blue coins lost": 0.0,
+      "questions to Blue": 0.0,
+      "messages to Red": 3.3333333333333335
+    }
+  }
+}
